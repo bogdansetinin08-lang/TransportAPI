@@ -1,0 +1,7 @@
+services:
+  transport-api:
+    build: .
+    container_name: transport-api
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
