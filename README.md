@@ -46,3 +46,9 @@ docker compose down
 ```
 
 Данные хранятся в памяти и сбрасываются при перезапуске приложения.
+
+## API Documentation
+
+Swagger UI �������� �� ������: http://localhost:5000/docs/
+
+API version: v1
